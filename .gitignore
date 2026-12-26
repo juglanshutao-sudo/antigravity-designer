@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.antigravity-designer/
+.DS_Store
+Thumbs.db
